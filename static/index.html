@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Lens | Moving Picture Study</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand-mark">VL<span>/</span>26</div>
+    <div class="masthead-rule"></div>
+    <p>Moving picture study · transcript intelligence</p>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div class="intro-copy">
+        <div class="kicker">A private screening room for the internet</div>
+        <h1>Stay with the<br><em>meaning.</em></h1>
+        <p class="dek">Bring any YouTube film to the desk. Its words become a searchable archive for clear answers, sharp notes, and a little more time back.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-art-top"><span>REEL / 001</span><span>VL—26</span></div>
+        <div class="hero-art-title">The<br><em>moving</em><br>word</div>
+        <div class="hero-art-line"></div>
+        <div class="hero-art-bottom"><span>IMAGE / VOICE / MEMORY</span><strong>▶</strong></div>
+      </div>
+    </section>
+
+    <section class="loader paper-panel">
+      <div class="section-label"><span>01</span> Load a new reel</div>
+      <form id="video-form">
+        <label for="youtube-url">YouTube address</label>
+        <div class="url-row">
+          <input id="youtube-url" type="url" required placeholder="https://www.youtube.com/watch?v=..." autocomplete="url">
+          <button type="submit" class="ink-button"><span>Index film</span><b>↗</b></button>
+        </div>
+      </form>
+      <div id="status" class="status" aria-live="polite">English transcripts · local semantic index · ready when you are</div>
+    </section>
+
+    <section id="workspace" class="workspace is-hidden">
+      <div class="workspace-head">
+        <div>
+          <div class="section-label"><span>02</span> Current screening</div>
+          <h2 id="video-title">Untitled film</h2>
+          <p id="video-meta">Waiting for transcript</p>
+        </div>
+        <div id="chunk-badge" class="stamp">NOT INDEXED</div>
+      </div>
+
+      <div class="film-grid">
+        <div class="screen-wrap">
+          <div class="screen-label">ON AIR <span>●</span></div>
+          <div class="screen"><iframe id="youtube-player" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+          <div class="screen-caption"><span>YOUTUBE / ORIGINAL SOURCE</span><span id="video-id-label">—</span></div>
+        </div>
+        <aside class="summary-card paper-panel">
+          <div class="section-label"><span>03</span> Editor's notes</div>
+          <h3>Short summary</h3>
+          <p id="summary-copy" class="placeholder">A concise reading of the film will appear here.</p>
+          <button id="summary-button" class="outline-button" type="button">Make a summary <span>✦</span></button>
+        </aside>
+      </div>
+
+      <div class="conversation paper-panel">
+        <div class="section-label"><span>04</span> Ask the archive</div>
+        <div class="conversation-intro"><h3>What would you like to know?</h3><p>Answers are grounded in the transcript currently on screen.</p></div>
+        <div id="messages" class="messages"><div class="empty-message">Ask about an idea, a quote, a person, or the film's central argument.</div></div>
+        <form id="chat-form" class="chat-form">
+          <input id="question" type="text" required maxlength="2000" placeholder="e.g. What is the central argument?">
+          <button type="submit" aria-label="Send question">↗</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer><span>VIDEO LENS</span><span>Built for close listening</span><span>CHROMA / MINILM / HF ROUTER</span></footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>
